@@ -1,0 +1,25 @@
+{
+  "name": "krish-backend",
+  "version": "1.0.7",
+  "description": "CLI to scaffold a backend-init Express + Mongoose starter",
+  "bin": {
+    "krish-backend": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "scaffold",
+    "cli",
+    "express",
+    "mongoose",
+    "backend"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
